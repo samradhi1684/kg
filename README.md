@@ -10,7 +10,7 @@ with **PyVis**.
 
 | Feature | Detail |
 |---|---|
-| Triple extraction | Hugging Face Inference API (flan-t5-base) |
+| Triple extraction | Powered by Groq (Llama 3.1) |
 | Graph visualisation | PyVis – interactive, zoomable, draggable |
 | In-memory caching | SHA-256 hash per user session |
 | Rate limiting | 10 API calls / 60 seconds per session |
@@ -49,12 +49,13 @@ streamlit run app.py
 
 ---
 
-## Getting a Free Hugging Face Token
+## Getting a Free Groq API Key
 
-1. Sign up at [huggingface.co](https://huggingface.co)
-2. Go to **Settings → Access Tokens**
-3. Create a token with **Read** scope
-4. Paste it into your secrets
+1. Go to https://console.groq.com
+2. Sign up (you can use Google login)
+3. Navigate to API Keys
+4. Click Create API Key
+5. Copy the key
 
 ---
 
