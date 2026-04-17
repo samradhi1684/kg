@@ -1,7 +1,7 @@
 # 🧠 Interactive Knowledge Graph Learning Playground
 
 A beginner-friendly web app that converts plain text into an interactive
-knowledge graph, powered by **Hugging Face flan-t5-base** and visualised
+knowledge graph, powered by **llama-3.1-8b-instant** and visualised
 with **PyVis**.
 
 ---
@@ -27,9 +27,9 @@ git clone <repo>
 cd kg_playground
 pip install -r requirements.txt
 
-# Add your HF token
+# Add your groq token
 cp .streamlit/secrets.toml.example .streamlit/secrets.toml
-# Then edit secrets.toml and replace hf_YOUR_TOKEN_HERE
+# Then edit secrets.toml and replace groq_YOUR_TOKEN_HERE
 
 streamlit run app.py
 ```
@@ -43,7 +43,7 @@ streamlit run app.py
 3. Point to `app.py`
 4. In **Secrets**, add:
    ```toml
-   HF_API_TOKEN = "hf_..."
+   GROQ_API_KEY = "..."
    ```
 5. Click **Deploy** – done ✅
 
@@ -81,7 +81,7 @@ kg_playground/
 ## Tech Stack
 
 - **Frontend + Backend**: Streamlit
-- **LLM API**: Hugging Face Inference (flan-t5-base, free tier)
+- **LLM API**: Groq API (llama-3.1-8b-instant)
 - **Graph**: PyVis
 - **Language**: Python only
 - **Deployment**: Streamlit Cloud (free)
