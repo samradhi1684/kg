@@ -3,7 +3,6 @@ import streamlit as st
 # ── PAGE CONFIG ──────────────────────────────────────────────────────────────
 st.set_page_config(
     page_title="Knowledge Graph Visualization",
-    page_icon="🧠",
     layout="wide",
 )
 
@@ -65,7 +64,7 @@ st.markdown("""
 def render_hero():
     st.markdown("""
     <div class="hero">
-        <h1>🧠 Knowledge Graph Visualizer</h1>
+        <h1>Knowledge Graph Visualizer</h1>
         <p>Turn natural language into interactive knowledge graphs</p>
     </div>
     """, unsafe_allow_html=True)
@@ -137,7 +136,7 @@ def main():
             st.warning("No triples extracted. Try clearer sentences.")
 
     st.markdown("---")
-    st.caption("Built by Samradhi 🚀")
+    st.caption("Built by Samradhi Sharma | 2026")
 
 
 if __name__ == "__main__":
